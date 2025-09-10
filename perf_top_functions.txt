@@ -1,0 +1,20 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 4K of event 'cycles:P'
+# Event count (approx.): 123477300145
+#
+# Overhead  CPU
+# ........  ...
+#
+   100.00%  -001
+            |          
+            |--31.83%--native_queued_spin_lock_slowpath
+            |          |          
+            |           --31.67%--_raw_spin_lock
+            |                     fsnotify_insert_event
+            |                     inotify_handle_inode_event
+            |                     fsnotify_handle_inode_event.isra.0
+            |                     send_to_group
